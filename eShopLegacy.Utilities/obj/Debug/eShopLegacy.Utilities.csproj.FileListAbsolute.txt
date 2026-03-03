@@ -1,0 +1,6 @@
+D:\Work\WorkSpace\appmod-cli-test\repos\eShopLegacyMVCSolution\eShopLegacy.Utilities\bin\Debug\eShopLegacy.Utilities.dll
+D:\Work\WorkSpace\appmod-cli-test\repos\eShopLegacyMVCSolution\eShopLegacy.Utilities\bin\Debug\eShopLegacy.Utilities.pdb
+D:\Work\WorkSpace\appmod-cli-test\repos\eShopLegacyMVCSolution\eShopLegacy.Utilities\obj\Debug\eShopLegacy.Utilities.csproj.AssemblyReference.cache
+D:\Work\WorkSpace\appmod-cli-test\repos\eShopLegacyMVCSolution\eShopLegacy.Utilities\obj\Debug\eShopLegacy.Utilities.csproj.CoreCompileInputs.cache
+D:\Work\WorkSpace\appmod-cli-test\repos\eShopLegacyMVCSolution\eShopLegacy.Utilities\obj\Debug\eShopLegacy.Utilities.dll
+D:\Work\WorkSpace\appmod-cli-test\repos\eShopLegacyMVCSolution\eShopLegacy.Utilities\obj\Debug\eShopLegacy.Utilities.pdb

@@ -1,0 +1,2 @@
+D:\Work\WorkSpace\appmod-cli-test\repos\eShopLegacyMVCSolution\src\eShopLegacyMVC\obj\Debug\eShopLegacyMVC.csproj.AssemblyReference.cache
+D:\Work\WorkSpace\appmod-cli-test\repos\eShopLegacyMVCSolution\src\eShopLegacyMVC\obj\Debug\eShopLegacyMVC.csproj.CoreCompileInputs.cache
